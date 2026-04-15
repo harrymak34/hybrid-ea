@@ -1,0 +1,35 @@
+project_name: hybrid-ea
+base_currency: USD
+initial_equity: 100000
+default_symbol: EURUSD
+sessions:
+  allowed_hours: [7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  max_spread_points: 2.0
+regime:
+  atr_period: 14
+  adx_period: 14
+  range_window: 36
+  trend_adx_min: 22.0
+  range_adx_max: 18.0
+  atr_min: 0.0004
+  ema_separation_min: 0.00035
+  range_width_atr_max: 5.0
+strategies:
+  trend:
+    risk_fraction: 0.005
+    atr_stop_multiple: 1.2
+    trail_mode: atr
+  range:
+    risk_fraction: 0.0025
+    edge_buffer_atr: 0.35
+    atr_stop_multiple: 0.8
+    use_opposite_edge_tp: true
+backtest:
+  data_file: null
+  commission_per_unit: 0.00002
+  slippage_points: 0.2
+walkforward:
+  dataset_bars: 1200
+  train_bars: 400
+  test_bars: 200
+  step_bars: 200

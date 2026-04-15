@@ -1,0 +1,16 @@
+symbols:
+  EURUSD:
+    asset_class: forex
+    point_value: 100000.0
+    contract_size: 100000
+    spread_points: 0.8
+  XAUUSD:
+    asset_class: metal
+    point_value: 100.0
+    contract_size: 100
+    spread_points: 18.0
+  US100:
+    asset_class: index
+    point_value: 1.0
+    contract_size: 1
+    spread_points: 12.0

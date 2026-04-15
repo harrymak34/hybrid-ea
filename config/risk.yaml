@@ -1,0 +1,5 @@
+risk:
+  daily_loss_cap: 0.03
+  max_consecutive_losses: 3
+  drawdown_risk_reduction_threshold: 0.05
+  drawdown_risk_multiplier: 0.5
